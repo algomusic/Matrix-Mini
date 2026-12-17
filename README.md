@@ -5,4 +5,4 @@ The Matrix Mini is an EMS VCS3-inspired monophonic synth with two oscillators, o
 
 The synth targets the blue sProject PCB with ESP32-S3, 8 MB flash and OPI PSRAM. Stereo audio runs at 48 kHz.
 
-The board is fitted with 7 potentiometers, **Dials 1–3** edit the source, and **5–7** edit the destination, and **dial 4** control the connection level. An OLED display is navigated with a rotatoy click encoder. A keyboard comprises 7 capacitive touch pads for triggering notes. The sProject boards has MIDI and Audio Sync in/out sockets.
+The board is fitted with 7 potentiometers, **Dials 1–3** edit the source parameters, dials **5–7** edit the destination parameters, and **dial 4** controls the connection level. An OLED display is navigated with a rotory click encoder. A keyboard for triggering notes is comprised of 7 capacitive touch pads. The Matrix Mini supports the sProject board's MIDI and Audio Sync in/out sockets.
