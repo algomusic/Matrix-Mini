@@ -21,6 +21,6 @@ area of the ESPConnect site.
 8. From the ‘Recommended OXsets’ menu select ‘app0 - 0x10000’
 9. Click the ‘Flash Firmware’ button, confirm if required, then wait for the firmware to be
 uploaded.
-10. The Matrix Mini should restart.
+10. The Matrix Mini should restart. If not, then disconnect and reconnect the power.
 11. If the buttons on the Matrix Mini are unresponsive then press the Reset button on the ESP32.
 12. Close the Browser.
