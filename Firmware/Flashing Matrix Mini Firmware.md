@@ -18,7 +18,7 @@ https://thelastoutpostworkshop.github.io/microcontroller_devkit/espconnect/
 section of the page.
 7. Drag the Matrix Mini...ino.bin file from your computer onto the Firmware Binary
 area of the ESPConnect site.
-8. From the ‘Recommended OXsets’ menu select ‘app0 - 0X10000’
+8. From the ‘Recommended OXsets’ menu select ‘app0 - 0x10000’
 9. Click the ‘Flash Firmware’ button, confirm if required, then wait for the firmware to be
 uploaded.
 10. The Matrix Mini should restart.
